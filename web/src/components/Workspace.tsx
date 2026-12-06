@@ -147,7 +147,10 @@ export const Workspace: React.FC = () => {
     <div className="min-h-dvh bg-[#F7F5F0] text-[#15221D] flex flex-col lg:flex-row">
       <aside className="hidden lg:flex lg:w-[260px] lg:flex-col lg:fixed lg:inset-y-0 bg-[#11342A] text-[#F7F5F0] border-r border-[#1B4B3D]">
         <div className="px-6 py-5 border-b border-[#1B4B3D]">
-          <span className="font-display text-2xl font-semibold tracking-tight whitespace-nowrap">{t('brand')}</span>
+          <span className="font-display text-2xl font-semibold tracking-tight whitespace-nowrap flex items-center gap-2.5">
+            <img src="/favicon.png" alt="" width={32} height={32} className="w-8 h-8" />
+            {t('brand')}
+          </span>
         </div>
 
         <div className="flex-1 overflow-y-auto px-4 py-5 space-y-6">

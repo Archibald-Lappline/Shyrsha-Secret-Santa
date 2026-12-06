@@ -343,7 +343,8 @@ export const AuthScreen: React.FC = () => {
   return (
     <div className="min-h-dvh bg-[#F7F5F0] text-[#15221D] flex flex-col">
       <header className="flex items-center justify-between gap-4 px-4 sm:px-6 lg:px-10 py-3 sm:py-4 pt-[max(0.75rem,env(safe-area-inset-top))] border-b border-[#E3DFD6] bg-white">
-        <span className="font-display text-xl font-semibold tracking-tight text-[#11342A] whitespace-nowrap shrink-0">
+        <span className="font-display text-xl font-semibold tracking-tight text-[#11342A] whitespace-nowrap shrink-0 flex items-center gap-2">
+          <img src="/favicon.png" alt="" width={28} height={28} className="w-7 h-7 animate-pop" />
           {t('brand')}
         </span>
 

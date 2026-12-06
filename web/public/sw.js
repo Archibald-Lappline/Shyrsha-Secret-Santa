@@ -8,6 +8,7 @@ self.addEventListener('push', (event) => {
   event.waitUntil(
     self.registration.showNotification(data.title || 'Shyrsha', {
       body: data.body || '',
+      icon: '/icon-192.png',
       tag: data.id,
       data: { url: data.url || '/' },
     })
